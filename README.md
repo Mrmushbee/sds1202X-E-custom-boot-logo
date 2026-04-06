@@ -1,18 +1,19 @@
 # sds1202X-E-custom-boot-logo
 this is a guide on how to change the boot logo on a siglent sds1202X-E with firmware version 1.3.27
+
 hardware required:
 torx bit size 10,
 a small flat head screw driver,
 a tty serial to usb interface (i used a ch341 eeprom programer with the jumber set to serial mode),
 3 wires (for serial connection in oscilloscope),
 a computer with a way to communicate with the serial to usb device (i used putty on windows 11).
-a usb flash drive with at least 1gb of space on it.
-
-NOTE: I am not liable for any damage done to your oscilloscope so proceed at your own risk. 
+a usb flash drive with at least 1gb of space on it. 
 
 software required:
 some kind of serial console (i used putty),
 photo veiwer capable of viewing photo details (specificly photo size in pixels and can open a bmp file),
+
+NOTE: I am not liable for any damage done to your oscilloscope so proceed at your own risk.
 
 how to part 1:
 1. unplug from power and unscrew all four torx screws, 2 next to front flip up legs, 2 under carry handle.
